@@ -1,0 +1,15 @@
+{
+  "name": "interactive-two.js",
+  "source": "index.html",
+  "scripts": {
+    "dev": "vite"
+  },
+  "devDependencies": {
+    "@types/node": "^24.2.1",
+    "vite": "^7.1.2"
+  },
+  "dependencies": {
+    "two.js": "^0.8.19",
+    "@whsy/dispatcher": "0.0.1-alpha.2"
+  }
+}
